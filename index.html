@@ -71,7 +71,7 @@ noscript p{margin-top:16px;font-weight:700}
 /* The proposal and its pictures are stored encrypted (AES-GCM). The key comes from the PIN (PBKDF2, SHA-256),
    so nothing readable is served until the right PIN is entered. Unlocking is remembered for this tab only. */
 (function(){
-  var SALT='X0C/P8lh/LR/6xLgle92nw==',ITER=600000,KEY='seat-pin';
+  var SALT='NciKUe+IU9y3jA807BuGNQ==',ITER=600000,KEY='seat-pin';
   var form=document.getElementById('f'),pin=document.getElementById('pin'),wrap=document.getElementById('w'),msg=document.getElementById('m'),go=document.getElementById('go'),bar=document.getElementById('bar'),cells=[].slice.call(wrap.querySelectorAll('i')),busy=false;
   var cs=window.crypto&&window.crypto.subtle;
   function b64(s){var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u}
